@@ -1,11 +1,13 @@
-# Logiover — Edge-Cached Real-Time REST APIs & Bulk Data Tools
+# Logiover — Edge-Cached Real-Time REST APIs, MCP Server & Bulk Data Tools
 
-We build sub-second, edge-cached JSON REST APIs on **RapidAPI** (free BASIC tier on every listing, Zero-500 JSON envelope) and pay-per-event bulk data extraction tools on **Apify**.
+We build sub-second, edge-cached JSON REST APIs across **RapidAPI** (43 public APIs), **API.market** (31+ approved live APIs with Free Trial & PAYG), and **Zyla API Hub** (55 live listings), plus 5 CASA-free **Google Sheets Add-ons** and bulk data scrapers on **Apify**.
 
 - **REST API Catalog & OpenAPI Docs:** https://logiover.com/apis/
-- **RapidAPI Provider Hub (Free Tier on All 30 APIs):** https://rapidapi.com/user/logiover
-- **MCP Server for Claude, Cursor & Windsurf (20 Live Tools):** https://github.com/logiover/logiover-mcp-server
+- **RapidAPI Provider Hub (Free BASIC Tier on All 43 APIs):** https://rapidapi.com/user/logiover
+- **API.market Storefront (Free Trial + PAYG):** https://api.market/store/logiover
+- **MCP Server for Claude, Cursor & Windsurf (29 Live Tools):** https://github.com/logiover/logiover-mcp-server
 - **Ready-to-Import n8n & MCP Templates:** https://logiover.com/apis/templates/
+- **Google Sheets Add-ons (5 Vertical Tools):** https://logiover.com/sheets/
 - **AI / LLM Discovery (`llms.txt`):** https://logiover.com/llms.txt
 
 ## Open-Source Client Starters (Node.js, Python & n8n)
@@ -16,7 +18,7 @@ We build sub-second, edge-cached JSON REST APIs on **RapidAPI** (free BASIC tier
 - [amazon-price-monitor-starter](https://github.com/logiover/amazon-price-monitor-starter) — Real-time Amazon ASIN BuyBox prices, offers & reviews
 - [b2b-lead-enrichment-pipeline](https://github.com/logiover/b2b-lead-enrichment-pipeline) — Company domain email finder + disposable email MX/RDAP validator
 
-## Live REST APIs on RapidAPI (30 Public APIs)
+## Live REST APIs on RapidAPI (43 Public APIs)
 
 | API | Category | Endpoints | Links |
 |---|---|---:|---|
@@ -26,20 +28,18 @@ We build sub-second, edge-cached JSON REST APIs on **RapidAPI** (free BASIC tier
 | **Universal Article & News Content Extractor** | News, Media | 3 | [Docs & n8n JSON](https://logiover.com/apis/universal-article-news-content-extractor1/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/universal-article-news-content-extractor1) |
 | **Website Tech Stack, Pixels & SEO Analyzer** | Tools | 3 | [Docs & n8n JSON](https://logiover.com/apis/website-tech-stack-pixels-seo-analyzer/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/website-tech-stack-pixels-seo-analyzer) |
 | **PDF Table & Structured Text Extractor API** | Data | 2 | [Docs & n8n JSON](https://logiover.com/apis/pdf-table-structured-text-extractor-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/pdf-table-structured-text-extractor-api) |
-| **Real-Time Amazon Product, Offers & Reviews** | eCommerce | 5 | [Docs & n8n JSON](https://logiover.com/apis/real-time-amazon-product-offers-reviews/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/real-time-amazon-product-offers-reviews) |
+| **Real-Time Amazon Product, Offers & Reviews** | eCommerce | 4 | [Docs & n8n JSON](https://logiover.com/apis/real-time-amazon-product-offers-reviews/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/real-time-amazon-product-offers-reviews) |
 | **Global E-Commerce Price & Stock Aggregator** | eCommerce | 3 | [Docs & n8n JSON](https://logiover.com/apis/global-e-commerce-price-stock-aggregator/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/global-e-commerce-price-stock-aggregator) |
 | **Google Shopping Price & Seller Comparison** | eCommerce | 3 | [Docs & n8n JSON](https://logiover.com/apis/google-shopping-price-seller-comparison/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/google-shopping-price-seller-comparison) |
 | **Shopify Store Spy & Best Sellers Tracker** | eCommerce | 4 | [Docs & n8n JSON](https://logiover.com/apis/shopify-store-spy-best-sellers-tracker/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/shopify-store-spy-best-sellers-tracker) |
-| **AliExpress & Temu Dropshipping Product Data** | eCommerce | 4 | [Docs & n8n JSON](https://logiover.com/apis/aliexpress-temu-dropshipping-product-data/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/aliexpress-temu-dropshipping-product-data) |
+| **AliExpress & Temu Dropshipping Product Data** | eCommerce | 3 | [Docs & n8n JSON](https://logiover.com/apis/aliexpress-temu-dropshipping-product-data/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/aliexpress-temu-dropshipping-product-data) |
 | **App Store & Google Play Reviews & ASO Data** | Data | 5 | [Docs & n8n JSON](https://logiover.com/apis/app-store-google-play-reviews-aso-data/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/app-store-google-play-reviews-aso-data) |
-| **Airbnb Vacation Rental Pricing & Occupancy** | Travel | 4 | [Docs & n8n JSON](https://logiover.com/apis/airbnb-vacation-rental-pricing-occupancy/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/airbnb-vacation-rental-pricing-occupancy) |
+| **Airbnb Vacation Rental Pricing & Occupancy** | Travel | 3 | [Docs & n8n JSON](https://logiover.com/apis/airbnb-vacation-rental-pricing-occupancy/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/airbnb-vacation-rental-pricing-occupancy) |
 | **Booking & Hotel Live Rates Availability API** | Travel | 3 | [Docs & n8n JSON](https://logiover.com/apis/booking-hotel-live-rates-availability-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/booking-hotel-live-rates-availability-api) |
 | **Global Real Estate Listings & Price Aggregator** | Business | 3 | [Docs & n8n JSON](https://logiover.com/apis/global-real-estate-listings-price-aggregator/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/global-real-estate-listings-price-aggregator) |
 | **Neighborhood Amenities & Walkability Data** | Location | 2 | [Docs & n8n JSON](https://logiover.com/apis/neighborhood-amenities-walkability-data/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/neighborhood-amenities-walkability-data) |
-| **Google Maps Local Business & Reviews Scraper** | Location | 4 | [Docs & n8n JSON](https://logiover.com/apis/google-maps-local-business-reviews-scraper1/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/google-maps-local-business-reviews-scraper1) |
 | **Company Domain to Email & Socials Finder** | Business | 2 | [Docs & n8n JSON](https://logiover.com/apis/company-domain-to-email-socials-finder/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/company-domain-to-email-socials-finder) |
-| **TikTok Video, Hashtag & Profile Analytics** | Social | 4 | [Docs & n8n JSON](https://logiover.com/apis/tiktok-video-hashtag-profile-analytics/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/tiktok-video-hashtag-profile-analytics) |
-| **Instagram Public Profile, Reels & Posts Data** | Social | 4 | [Docs & n8n JSON](https://logiover.com/apis/instagram-public-profile-reels-posts-data/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/instagram-public-profile-reels-posts-data) |
+| **TikTok Video, Hashtag & Profile Analytics** | Social | 2 | [Docs & n8n JSON](https://logiover.com/apis/tiktok-video-hashtag-profile-analytics/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/tiktok-video-hashtag-profile-analytics) |
 | **Remote Tech Jobs & Hiring Feed Aggregator** | Jobs | 3 | [Docs & n8n JSON](https://logiover.com/apis/remote-tech-jobs-hiring-feed-aggregator/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/remote-tech-jobs-hiring-feed-aggregator) |
 | **Global Flight & Airport Live Status Tracker** | Travel | 3 | [Docs & n8n JSON](https://logiover.com/apis/global-flight-airport-live-status-tracker/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/global-flight-airport-live-status-tracker) |
 | **Universal Product Barcode (EAN/UPC/GTIN) API** | eCommerce | 2 | [Docs & n8n JSON](https://logiover.com/apis/universal-product-barcode-ean-upc-gtin-api2/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/universal-product-barcode-ean-upc-gtin-api2) |
@@ -50,6 +50,21 @@ We build sub-second, edge-cached JSON REST APIs on **RapidAPI** (free BASIC tier
 | **Open Source Packages, GitHub & CVE Scanner API** | Tools | 4 | [Docs & n8n JSON](https://logiover.com/apis/open-source-packages-github-cve-scanner-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/open-source-packages-github-cve-scanner-api) |
 | **Global LEI Company Registry & EU VAT Validator API** | Business | 4 | [Docs & n8n JSON](https://logiover.com/apis/global-lei-company-registry-eu-vat-validator-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/global-lei-company-registry-eu-vat-validator-api) |
 | **Podcast Directory, Episodes & RSS Feed JSON API** | Media | 4 | [Docs & n8n JSON](https://logiover.com/apis/podcast-directory-episodes-rss-feed-json-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/podcast-directory-episodes-rss-feed-json-api) |
+| **Stock Market Quotes, OHLCV History & Screener API** | Finance | 11 | [Docs & n8n JSON](https://logiover.com/apis/stock-market-quotes-ohlcv-history-screener-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/stock-market-quotes-ohlcv-history-screener-api) |
+| **Live Crypto Prices, DeFi TVL & Fear Greed API** | Finance | 5 | [Docs & n8n JSON](https://logiover.com/apis/live-crypto-prices-defi-tvl-fear-greed-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/live-crypto-prices-defi-tvl-fear-greed-api) |
+| **Live Forex Exchange Rates & Currency Converter API** | Finance | 4 | [Docs & n8n JSON](https://logiover.com/apis/live-forex-exchange-rates-currency-converter-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/live-forex-exchange-rates-currency-converter-api) |
+| **Global Weather Forecast & Air Quality API** | Weather | 5 | [Docs & n8n JSON](https://logiover.com/apis/global-weather-forecast-air-quality-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/global-weather-forecast-air-quality-api) |
+| **IP Geolocation, ASN & VPN Threat Intelligence API** | Cybersecurity | 4 | [Docs & n8n JSON](https://logiover.com/apis/ip-geolocation-asn-vpn-threat-intelligence-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/ip-geolocation-asn-vpn-threat-intelligence-api) |
+| **IBAN, BIC SWIFT & Credit Card BIN Validator API** | Finance | 4 | [Docs & n8n JSON](https://logiover.com/apis/iban-bic-swift-credit-card-bin-validator-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/iban-bic-swift-credit-card-bin-validator-api) |
+| **Global Public Holidays & Business Days API** | Tools | 4 | [Docs & n8n JSON](https://logiover.com/apis/global-public-holidays-business-days-api1/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/global-public-holidays-business-days-api1) |
+| **Books, ISBN-10/13 Lookup & Author Metadata API** | Data | 5 | [Docs & n8n JSON](https://logiover.com/apis/books-isbn-10-13-lookup-author-metadata-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/books-isbn-10-13-lookup-author-metadata-api) |
+| **Steam Games, Live Players & PC Deals API** | Gaming | 5 | [Docs & n8n JSON](https://logiover.com/apis/steam-games-live-players-pc-deals-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/steam-games-live-players-pc-deals-api) |
+| **Food Nutrition, Calories, Allergens & Recipes API** | Food | 5 | [Docs & n8n JSON](https://logiover.com/apis/food-nutrition-calories-allergens-recipes-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/food-nutrition-calories-allergens-recipes-api) |
+| **FDA Drugs, NDC & Safety Recalls API** | Health and Fitness | 5 | [Docs & n8n JSON](https://logiover.com/apis/fda-drugs-ndc-safety-recalls-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/fda-drugs-ndc-safety-recalls-api) |
+| **World Bank Countries, GDP & Macro Data API** | Data | 4 | [Docs & n8n JSON](https://logiover.com/apis/world-bank-countries-gdp-macro-data-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/world-bank-countries-gdp-macro-data-api) |
+| **Vehicle VIN Decoder, Models & Recalls API** | Transportation | 4 | [Docs & n8n JSON](https://logiover.com/apis/vehicle-vin-decoder-models-recalls-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/vehicle-vin-decoder-models-recalls-api) |
+| **Airports Directory, Live METAR & TAF API** | Travel | 4 | [Docs & n8n JSON](https://logiover.com/apis/airports-directory-live-metar-taf-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/airports-directory-live-metar-taf-api) |
+| **English Dictionary, Thesaurus & Text NLP API** | Text Analysis | 4 | [Docs & n8n JSON](https://logiover.com/apis/english-dictionary-thesaurus-text-nlp-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/english-dictionary-thesaurus-text-nlp-api) |
 
 ---
 
