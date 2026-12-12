@@ -1,11 +1,11 @@
 # Logiover — Edge-Cached Real-Time REST APIs, MCP Server & Bulk Data Tools
 
-We build sub-second, edge-cached JSON REST APIs across **RapidAPI** (43 public APIs), **API.market** (31+ approved live APIs with Free Trial & PAYG), and **Zyla API Hub** (55 live listings), plus 5 CASA-free **Google Sheets Add-ons** and bulk data scrapers on **Apify**.
+We build sub-second, edge-cached JSON REST APIs across **RapidAPI** (48 public APIs), **API.market** (45+ live & in-review APIs with Free Trial & PAYG), and **Zyla API Hub** (55+ live listings), plus 5 CASA-free **Google Sheets Add-ons** and bulk data scrapers on **Apify**.
 
 - **REST API Catalog & OpenAPI Docs:** https://logiover.com/apis/
-- **RapidAPI Provider Hub (Free BASIC Tier on All 43 APIs):** https://rapidapi.com/user/logiover
+- **RapidAPI Provider Hub (Free BASIC Tier on All 48 APIs):** https://rapidapi.com/user/logiover
 - **API.market Storefront (Free Trial + PAYG):** https://api.market/store/logiover
-- **MCP Server for Claude, Cursor & Windsurf (29 Live Tools):** https://github.com/logiover/logiover-mcp-server
+- **MCP Server for Claude, Cursor & Windsurf (35 Live Tools):** https://github.com/logiover/logiover-mcp-server
 - **Ready-to-Import n8n & MCP Templates:** https://logiover.com/apis/templates/
 - **Google Sheets Add-ons (5 Vertical Tools):** https://logiover.com/sheets/
 - **AI / LLM Discovery (`llms.txt`):** https://logiover.com/llms.txt
@@ -18,7 +18,7 @@ We build sub-second, edge-cached JSON REST APIs across **RapidAPI** (43 public A
 - [amazon-price-monitor-starter](https://github.com/logiover/amazon-price-monitor-starter) — Real-time Amazon ASIN BuyBox prices, offers & reviews
 - [b2b-lead-enrichment-pipeline](https://github.com/logiover/b2b-lead-enrichment-pipeline) — Company domain email finder + disposable email MX/RDAP validator
 
-## Live REST APIs on RapidAPI (43 Public APIs)
+## Live REST APIs on RapidAPI (48 Public APIs)
 
 | API | Category | Endpoints | Links |
 |---|---|---:|---|
@@ -65,6 +65,11 @@ We build sub-second, edge-cached JSON REST APIs across **RapidAPI** (43 public A
 | **Vehicle VIN Decoder, Models & Recalls API** | Transportation | 4 | [Docs & n8n JSON](https://logiover.com/apis/vehicle-vin-decoder-models-recalls-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/vehicle-vin-decoder-models-recalls-api) |
 | **Airports Directory, Live METAR & TAF API** | Travel | 4 | [Docs & n8n JSON](https://logiover.com/apis/airports-directory-live-metar-taf-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/airports-directory-live-metar-taf-api) |
 | **English Dictionary, Thesaurus & Text NLP API** | Text Analysis | 4 | [Docs & n8n JSON](https://logiover.com/apis/english-dictionary-thesaurus-text-nlp-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/english-dictionary-thesaurus-text-nlp-api) |
+| **Global Postal Code, US ZIP & Distance Geocoder API** | Location | 4 | [Docs & n8n JSON](https://logiover.com/apis/global-postal-code-us-zip-distance-geocoder-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/global-postal-code-us-zip-distance-geocoder-api) |
+| **ClinicalTrials.gov Studies, Phases & Sponsors API** | Health and Fitness | 4 | [Docs & n8n JSON](https://logiover.com/apis/clinicaltrials-gov-studies-phases-sponsors-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/clinicaltrials-gov-studies-phases-sponsors-api) |
+| **Global Earthquakes, Natural Events & Space Weather API** | Weather | 4 | [Docs & n8n JSON](https://logiover.com/apis/global-earthquakes-natural-events-space-weather-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/global-earthquakes-natural-events-space-weather-api) |
+| **Wikipedia Summaries & Wikidata Knowledge Graph API** | Artificial Intelligence/Machine Learning | 4 | [Docs & n8n JSON](https://logiover.com/apis/wikipedia-summaries-wikidata-knowledge-graph-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/wikipedia-summaries-wikidata-knowledge-graph-api) |
+| **US Federal Register, Executive Orders & Agency Rules API** | Data | 4 | [Docs & n8n JSON](https://logiover.com/apis/us-federal-register-executive-orders-agency-rules-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/us-federal-register-executive-orders-agency-rules-api) |
 
 ---
 
