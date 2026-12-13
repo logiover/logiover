@@ -1,24 +1,26 @@
 # Logiover — Edge-Cached Real-Time REST APIs, MCP Server & Bulk Data Tools
 
-We build sub-second, edge-cached JSON REST APIs across **RapidAPI** (48 public APIs), **API.market** (45+ live & in-review APIs with Free Trial & PAYG), and **Zyla API Hub** (55+ live listings), plus 5 CASA-free **Google Sheets Add-ons** and bulk data scrapers on **Apify**.
+We build sub-second, edge-cached JSON REST APIs across **RapidAPI** (53 public APIs), **API.market** (39+ approved & 55 total APIs with Free Trial & PAYG), and **Zyla API Hub** (60 live listings), plus 5 CASA-free **Google Sheets Add-ons** and bulk data scrapers on **Apify**.
 
 - **REST API Catalog & OpenAPI Docs:** https://logiover.com/apis/
-- **RapidAPI Provider Hub (Free BASIC Tier on All 48 APIs):** https://rapidapi.com/user/logiover
+- **RapidAPI Provider Hub (Free BASIC Tier on All 53 APIs):** https://rapidapi.com/user/logiover
 - **API.market Storefront (Free Trial + PAYG):** https://api.market/store/logiover
-- **MCP Server for Claude, Cursor & Windsurf (35 Live Tools):** https://github.com/logiover/logiover-mcp-server
+- **MCP Server for Claude, Cursor & Windsurf (40 Live Tools):** https://github.com/logiover/logiover-mcp-server
 - **Ready-to-Import n8n & MCP Templates:** https://logiover.com/apis/templates/
 - **Google Sheets Add-ons (5 Vertical Tools):** https://logiover.com/sheets/
 - **AI / LLM Discovery (`llms.txt`):** https://logiover.com/llms.txt
 
 ## Open-Source Client Starters (Node.js, Python & n8n)
 
+- [cisa-kev-epss-cve-triage-kit](https://github.com/logiover/cisa-kev-epss-cve-triage-kit) — Automated CI/CD & SOC vulnerability triage combining MITRE CVE 5.1, FIRST.org EPSS & U.S. CISA KEV
+- [edu-domain-university-verifier-kit](https://github.com/logiover/edu-domain-university-verifier-kit) — Verify global student .edu & academic email domains across 115,000+ ROR universities
 - [youtube-transcript-mcp-starter](https://github.com/logiover/youtube-transcript-mcp-starter) — YouTube transcripts & chapters for RAG & AI agents (no v3 quota)
 - [url-to-llm-markdown-rag-kit](https://github.com/logiover/url-to-llm-markdown-rag-kit) — Convert any URL into clean, token-optimized Markdown for LangChain & Claude
 - [shopify-store-spy-n8n-kit](https://github.com/logiover/shopify-store-spy-n8n-kit) — Track competitor Shopify best sellers, variant pricing & stock
 - [amazon-price-monitor-starter](https://github.com/logiover/amazon-price-monitor-starter) — Real-time Amazon ASIN BuyBox prices, offers & reviews
 - [b2b-lead-enrichment-pipeline](https://github.com/logiover/b2b-lead-enrichment-pipeline) — Company domain email finder + disposable email MX/RDAP validator
 
-## Live REST APIs on RapidAPI (48 Public APIs)
+## Live REST APIs on RapidAPI (53 Public APIs)
 
 | API | Category | Endpoints | Links |
 |---|---|---:|---|
@@ -70,6 +72,11 @@ We build sub-second, edge-cached JSON REST APIs across **RapidAPI** (48 public A
 | **Global Earthquakes, Natural Events & Space Weather API** | Weather | 4 | [Docs & n8n JSON](https://logiover.com/apis/global-earthquakes-natural-events-space-weather-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/global-earthquakes-natural-events-space-weather-api) |
 | **Wikipedia Summaries & Wikidata Knowledge Graph API** | Artificial Intelligence/Machine Learning | 4 | [Docs & n8n JSON](https://logiover.com/apis/wikipedia-summaries-wikidata-knowledge-graph-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/wikipedia-summaries-wikidata-knowledge-graph-api) |
 | **US Federal Register, Executive Orders & Agency Rules API** | Data | 4 | [Docs & n8n JSON](https://logiover.com/apis/us-federal-register-executive-orders-agency-rules-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/us-federal-register-executive-orders-agency-rules-api) |
+| **US Treasury Debt, Interest Rates & IRS FX API** | Finance | 4 | [Docs & n8n JSON](https://logiover.com/apis/us-treasury-debt-interest-rates-irs-fx-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/us-treasury-debt-interest-rates-irs-fx-api) |
+| **CISA KEV, EPSS Exploit Score & CVE Threat Intel API** | Cybersecurity | 4 | [Docs & n8n JSON](https://logiover.com/apis/cisa-kev-epss-exploit-score-cve-threat-intel-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/cisa-kev-epss-exploit-score-cve-threat-intel-api) |
+| **US Federal Contracts, Grants & Spending API** | Business | 4 | [Docs & n8n JSON](https://logiover.com/apis/us-federal-contracts-grants-spending-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/us-federal-contracts-grants-spending-api) |
+| **Global Universities & Research Institutions API** | Science | 4 | [Docs & n8n JSON](https://logiover.com/apis/global-universities-research-institutions-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/global-universities-research-institutions-api) |
+| **TV Shows, Episodes, Cast & Broadcast Schedule API** | Media | 4 | [Docs & n8n JSON](https://logiover.com/apis/tv-shows-episodes-cast-broadcast-schedule-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/tv-shows-episodes-cast-broadcast-schedule-api) |
 
 ---
 
