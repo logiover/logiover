@@ -1,11 +1,11 @@
 # Logiover — Edge-Cached Real-Time REST APIs, MCP Server & Bulk Data Tools
 
-We build sub-second, edge-cached JSON REST APIs across **RapidAPI** (53 public APIs), **API.market** (39+ approved & 55 total APIs with Free Trial & PAYG), and **Zyla API Hub** (60 live listings), plus 5 CASA-free **Google Sheets Add-ons** and bulk data scrapers on **Apify**.
+We build sub-second, edge-cached JSON REST APIs across **RapidAPI** (58 public APIs), **API.market** (39+ approved & 60 total APIs with Free Trial & PAYG), and **Zyla API Hub** (60 live listings), plus 5 CASA-free **Google Sheets Add-ons** and bulk data scrapers on **Apify**.
 
 - **REST API Catalog & OpenAPI Docs:** https://logiover.com/apis/
-- **RapidAPI Provider Hub (Free BASIC Tier on All 53 APIs):** https://rapidapi.com/user/logiover
+- **RapidAPI Provider Hub (Free BASIC Tier on All 58 APIs):** https://rapidapi.com/user/logiover
 - **API.market Storefront (Free Trial + PAYG):** https://api.market/store/logiover
-- **MCP Server for Claude, Cursor & Windsurf (40 Live Tools):** https://github.com/logiover/logiover-mcp-server
+- **MCP Server for Claude, Cursor & Windsurf (45 Live Tools):** https://github.com/logiover/logiover-mcp-server
 - **Ready-to-Import n8n & MCP Templates:** https://logiover.com/apis/templates/
 - **Google Sheets Add-ons (5 Vertical Tools):** https://logiover.com/sheets/
 - **AI / LLM Discovery (`llms.txt`):** https://logiover.com/llms.txt
@@ -20,7 +20,7 @@ We build sub-second, edge-cached JSON REST APIs across **RapidAPI** (53 public A
 - [amazon-price-monitor-starter](https://github.com/logiover/amazon-price-monitor-starter) — Real-time Amazon ASIN BuyBox prices, offers & reviews
 - [b2b-lead-enrichment-pipeline](https://github.com/logiover/b2b-lead-enrichment-pipeline) — Company domain email finder + disposable email MX/RDAP validator
 
-## Live REST APIs on RapidAPI (53 Public APIs)
+## Live REST APIs on RapidAPI (58 Public APIs)
 
 | API | Category | Endpoints | Links |
 |---|---|---:|---|
@@ -77,6 +77,11 @@ We build sub-second, edge-cached JSON REST APIs across **RapidAPI** (53 public A
 | **US Federal Contracts, Grants & Spending API** | Business | 4 | [Docs & n8n JSON](https://logiover.com/apis/us-federal-contracts-grants-spending-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/us-federal-contracts-grants-spending-api) |
 | **Global Universities & Research Institutions API** | Science | 4 | [Docs & n8n JSON](https://logiover.com/apis/global-universities-research-institutions-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/global-universities-research-institutions-api) |
 | **TV Shows, Episodes, Cast & Broadcast Schedule API** | Media | 4 | [Docs & n8n JSON](https://logiover.com/apis/tv-shows-episodes-cast-broadcast-schedule-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/tv-shows-episodes-cast-broadcast-schedule-api) |
+| **US Healthcare NPI Registry & Physician Directory API** | Health and Fitness | 4 | [Docs & n8n JSON](https://logiover.com/apis/us-healthcare-npi-registry-physician-directory-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/us-healthcare-npi-registry-physician-directory-api) |
+| **Medical ICD-10-CM, HCPCS & RxNorm Drug Codes API** | Health and Fitness | 4 | [Docs & n8n JSON](https://logiover.com/apis/medical-icd-10-cm-hcpcs-rxnorm-drug-codes-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/medical-icd-10-cm-hcpcs-rxnorm-drug-codes-api) |
+| **US Nonprofits, 501(c)(3) Verification & IRS 990 API** | Business | 4 | [Docs & n8n JSON](https://logiover.com/apis/us-nonprofits-501-c-3-verification-irs-990-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/us-nonprofits-501-c-3-verification-irs-990-api) |
+| **US FDIC Banks, Branches, Financials & Failures API** | Finance | 4 | [Docs & n8n JSON](https://logiover.com/apis/us-fdic-banks-branches-financials-failures-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/us-fdic-banks-branches-financials-failures-api) |
+| **Song Lyrics, Synced LRC & Music Track Metadata API** | Music | 4 | [Docs & n8n JSON](https://logiover.com/apis/song-lyrics-synced-lrc-music-track-metadata-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/song-lyrics-synced-lrc-music-track-metadata-api) |
 
 ---
 
