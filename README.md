@@ -1,17 +1,20 @@
 # Logiover — Edge-Cached Real-Time REST APIs, MCP Server & Bulk Data Tools
 
-We build sub-second, edge-cached JSON REST APIs across **RapidAPI** (58 public APIs), **API.market** (39+ approved & 60 total APIs with Free Trial & PAYG), and **Zyla API Hub** (60 live listings), plus 5 CASA-free **Google Sheets Add-ons** and bulk data scrapers on **Apify**.
+We build sub-second, edge-cached JSON REST APIs across **RapidAPI** (63 public APIs), **API.market** (42+ approved & 65 total APIs with Free Trial & PAYG), and **Zyla API Hub** (65+ live listings), plus 5 CASA-free **Google Sheets Add-ons** and **329** bulk data scrapers on **Apify**.
 
 - **REST API Catalog & OpenAPI Docs:** https://logiover.com/apis/
-- **RapidAPI Provider Hub (Free BASIC Tier on All 58 APIs):** https://rapidapi.com/user/logiover
+- **RapidAPI Provider Hub (Free BASIC Tier on All 63 APIs):** https://rapidapi.com/user/logiover
 - **API.market Storefront (Free Trial + PAYG):** https://api.market/store/logiover
-- **MCP Server for Claude, Cursor & Windsurf (45 Live Tools):** https://github.com/logiover/logiover-mcp-server
+- **MCP Server for Claude, Cursor & Windsurf (50 Live Tools):** https://github.com/logiover/logiover-mcp-server
 - **Ready-to-Import n8n & MCP Templates:** https://logiover.com/apis/templates/
 - **Google Sheets Add-ons (5 Vertical Tools):** https://logiover.com/sheets/
+- **Bulk Scrapers Catalog (329 Apify Actors):** https://logiover.com/scrapers/
 - **AI / LLM Discovery (`llms.txt`):** https://logiover.com/llms.txt
 
 ## Open-Source Client Starters (Node.js, Python & n8n)
 
+- [global-macro-cpi-rates-starter](https://github.com/logiover/global-macro-cpi-rates-starter) — IMF CPI inflation forecasts, ECB policy rates, US Treasury yields & 150-country purchasing power calculator
+- [cfpb-bank-risk-monitor-starter](https://github.com/logiover/cfpb-bank-risk-monitor-starter) — Monitor US CFPB bank, credit card & fintech consumer complaints and company risk profiles
 - [cisa-kev-epss-cve-triage-kit](https://github.com/logiover/cisa-kev-epss-cve-triage-kit) — Automated CI/CD & SOC vulnerability triage combining MITRE CVE 5.1, FIRST.org EPSS & U.S. CISA KEV
 - [edu-domain-university-verifier-kit](https://github.com/logiover/edu-domain-university-verifier-kit) — Verify global student .edu & academic email domains across 115,000+ ROR universities
 - [youtube-transcript-mcp-starter](https://github.com/logiover/youtube-transcript-mcp-starter) — YouTube transcripts & chapters for RAG & AI agents (no v3 quota)
@@ -20,7 +23,7 @@ We build sub-second, edge-cached JSON REST APIs across **RapidAPI** (58 public A
 - [amazon-price-monitor-starter](https://github.com/logiover/amazon-price-monitor-starter) — Real-time Amazon ASIN BuyBox prices, offers & reviews
 - [b2b-lead-enrichment-pipeline](https://github.com/logiover/b2b-lead-enrichment-pipeline) — Company domain email finder + disposable email MX/RDAP validator
 
-## Live REST APIs on RapidAPI (58 Public APIs)
+## Live REST APIs on RapidAPI (63 Public APIs)
 
 | API | Category | Endpoints | Links |
 |---|---|---:|---|
@@ -82,6 +85,11 @@ We build sub-second, edge-cached JSON REST APIs across **RapidAPI** (58 public A
 | **US Nonprofits, 501(c)(3) Verification & IRS 990 API** | Business | 4 | [Docs & n8n JSON](https://logiover.com/apis/us-nonprofits-501-c-3-verification-irs-990-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/us-nonprofits-501-c-3-verification-irs-990-api) |
 | **US FDIC Banks, Branches, Financials & Failures API** | Finance | 4 | [Docs & n8n JSON](https://logiover.com/apis/us-fdic-banks-branches-financials-failures-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/us-fdic-banks-branches-financials-failures-api) |
 | **Song Lyrics, Synced LRC & Music Track Metadata API** | Music | 4 | [Docs & n8n JSON](https://logiover.com/apis/song-lyrics-synced-lrc-music-track-metadata-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/song-lyrics-synced-lrc-music-track-metadata-api) |
+| **Global Macro Economy, CPI Inflation & Central Bank Rates** | Finance | 4 | [Docs & n8n JSON](https://logiover.com/apis/global-macro-economy-cpi-inflation-central-bank-rates/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/global-macro-economy-cpi-inflation-central-bank-rates) |
+| **US CFPB Bank, Fintech & Credit Complaints API** | Finance | 4 | [Docs & n8n JSON](https://logiover.com/apis/us-cfpb-bank-fintech-credit-complaints-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/us-cfpb-bank-fintech-credit-complaints-api) |
+| **Tech News, Hacker News Trends & Startup Buzz API** | News, Media | 4 | [Docs & n8n JSON](https://logiover.com/apis/tech-news-hacker-news-trends-startup-buzz-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/tech-news-hacker-news-trends-startup-buzz-api) |
+| **Space Satellites, Live ISS Tracker & Solar Astronomy API** | Science | 4 | [Docs & n8n JSON](https://logiover.com/apis/space-satellites-live-iss-tracker-solar-astronomy-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/space-satellites-live-iss-tracker-solar-astronomy-api) |
+| **NOAA Coastal Tides, Water Levels & Marine Sensors API** | Weather | 4 | [Docs & n8n JSON](https://logiover.com/apis/noaa-coastal-tides-water-levels-marine-sensors-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/noaa-coastal-tides-water-levels-marine-sensors-api) |
 
 ---
 
