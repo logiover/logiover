@@ -1,11 +1,11 @@
 # Logiover — Edge-Cached Real-Time REST APIs, MCP Server & Bulk Data Tools
 
-We build sub-second, edge-cached JSON REST APIs across **RapidAPI** (63 public APIs), **API.market** (42+ approved & 65 total APIs with Free Trial & PAYG), and **Zyla API Hub** (65+ live listings), plus 5 CASA-free **Google Sheets Add-ons** and **329** bulk data scrapers on **Apify**.
+We build sub-second, edge-cached JSON REST APIs across **RapidAPI** (73 public APIs), **API.market** (50+ approved & 75 total APIs with Free Trial & PAYG), and **Zyla API Hub** (70+ live listings), plus 5 CASA-free **Google Sheets Add-ons** and **329+** bulk data scrapers on **Apify**.
 
 - **REST API Catalog & OpenAPI Docs:** https://logiover.com/apis/
-- **RapidAPI Provider Hub (Free BASIC Tier on All 63 APIs):** https://rapidapi.com/user/logiover
+- **RapidAPI Provider Hub (Free BASIC Tier on All 73 APIs):** https://rapidapi.com/user/logiover
 - **API.market Storefront (Free Trial + PAYG):** https://api.market/store/logiover
-- **MCP Server for Claude, Cursor & Windsurf (50 Live Tools):** https://github.com/logiover/logiover-mcp-server
+- **MCP Server for Claude, Cursor & Windsurf (60 Live Tools):** https://github.com/logiover/logiover-mcp-server
 - **Ready-to-Import n8n & MCP Templates:** https://logiover.com/apis/templates/
 - **Google Sheets Add-ons (5 Vertical Tools):** https://logiover.com/sheets/
 - **Bulk Scrapers Catalog (329 Apify Actors):** https://logiover.com/scrapers/
@@ -23,7 +23,7 @@ We build sub-second, edge-cached JSON REST APIs across **RapidAPI** (63 public A
 - [amazon-price-monitor-starter](https://github.com/logiover/amazon-price-monitor-starter) — Real-time Amazon ASIN BuyBox prices, offers & reviews
 - [b2b-lead-enrichment-pipeline](https://github.com/logiover/b2b-lead-enrichment-pipeline) — Company domain email finder + disposable email MX/RDAP validator
 
-## Live REST APIs on RapidAPI (63 Public APIs)
+## Live REST APIs on RapidAPI (73 Public APIs)
 
 | API | Category | Endpoints | Links |
 |---|---|---:|---|
@@ -90,6 +90,16 @@ We build sub-second, edge-cached JSON REST APIs across **RapidAPI** (63 public A
 | **Tech News, Hacker News Trends & Startup Buzz API** | News, Media | 4 | [Docs & n8n JSON](https://logiover.com/apis/tech-news-hacker-news-trends-startup-buzz-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/tech-news-hacker-news-trends-startup-buzz-api) |
 | **Space Satellites, Live ISS Tracker & Solar Astronomy API** | Science | 4 | [Docs & n8n JSON](https://logiover.com/apis/space-satellites-live-iss-tracker-solar-astronomy-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/space-satellites-live-iss-tracker-solar-astronomy-api) |
 | **NOAA Coastal Tides, Water Levels & Marine Sensors API** | Weather | 4 | [Docs & n8n JSON](https://logiover.com/apis/noaa-coastal-tides-water-levels-marine-sensors-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/noaa-coastal-tides-water-levels-marine-sensors-api) |
+| **US National Weather Service Alerts & Point Forecasts API** | Weather | 4 | [Docs & n8n JSON](https://logiover.com/apis/us-national-weather-service-alerts-point-forecasts-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/us-national-weather-service-alerts-point-forecasts-api) |
+| **UK Grid Carbon Intensity & Renewable Fuel Mix API** | Energy | 4 | [Docs & n8n JSON](https://logiover.com/apis/uk-grid-carbon-intensity-renewable-fuel-mix-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/uk-grid-carbon-intensity-renewable-fuel-mix-api) |
+| **UK Parliament MPs, Constituencies & Commons Votes API** | Data | 4 | [Docs & n8n JSON](https://logiover.com/apis/uk-parliament-mps-constituencies-commons-votes-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/uk-parliament-mps-constituencies-commons-votes-api) |
+| **Open Access Fine Art Museum & CC0 Paintings API** | Entertainment | 4 | [Docs & n8n JSON](https://logiover.com/apis/open-access-fine-art-museum-cc0-paintings-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/open-access-fine-art-museum-cc0-paintings-api) |
+| **PubChem Chemical Compounds, SMILES & Lipinski API** | Science | 4 | [Docs & n8n JSON](https://logiover.com/apis/pubchem-chemical-compounds-smiles-lipinski-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/pubchem-chemical-compounds-smiles-lipinski-api) |
+| **Open Source Package Vulnerability & SBOM Security API** | Cybersecurity | 4 | [Docs & n8n JSON](https://logiover.com/apis/open-source-package-vulnerability-sbom-security-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/open-source-package-vulnerability-sbom-security-api) |
+| **EU VAT Number Validator & Global Tax ID Verification API** | Finance | 4 | [Docs & n8n JSON](https://logiover.com/apis/eu-vat-number-validator-global-tax-id-verification-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/eu-vat-number-validator-global-tax-id-verification-api) |
+| **UK Street Crime, Safety Score & Police Neighborhoods API** | Location | 4 | [Docs & n8n JSON](https://logiover.com/apis/uk-street-crime-safety-score-police-neighborhoods-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/uk-street-crime-safety-score-police-neighborhoods-api) |
+| **UK Food Hygiene Ratings & Restaurant Inspection API** | Food | 4 | [Docs & n8n JSON](https://logiover.com/apis/uk-food-hygiene-ratings-restaurant-inspection-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/uk-food-hygiene-ratings-restaurant-inspection-api) |
+| **EU Economic Indicators, HICP Inflation & GDP Stats API** | Finance | 4 | [Docs & n8n JSON](https://logiover.com/apis/eu-economic-indicators-hicp-inflation-gdp-stats-api/) · [RapidAPI Playground](https://rapidapi.com/logiover/api/eu-economic-indicators-hicp-inflation-gdp-stats-api) |
 
 ---
 
