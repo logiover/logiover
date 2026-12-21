@@ -1,23 +1,27 @@
-# Logiover — 73+ Edge REST APIs, 329+ Cloud Web Scrapers, Python SDK & 60-Tool MCP Server
+# Logiover — 78+ Edge REST APIs (304+ Endpoints), 329+ Cloud Web Scrapers, Python SDK & 65-Tool MCP Server
 
-We engineer sub-second, edge-cached JSON REST APIs across **RapidAPI** (73 public APIs), **API.market** (75 APIs with Free Trial & PAYG), and **Zyla API Hub** (70+ live listings), an official **Python SDK on PyPI (`pip install logiover`)**, a **60-tool MIT MCP Server** for Claude & Cursor, 5 CASA-free **Google Sheets Add-ons**, and **329+** Pay-Per-Event bulk extractors & Multi-Tenant Standby APIs on **Apify Store**.
+We engineer sub-second, edge-cached JSON REST APIs across **RapidAPI** (78 public APIs), **API.market** (80 APIs / 69+ Approved Live with Free Trial & PAYG), and **Zyla API Hub** (75+ live listings), an official **Python SDK on PyPI (`pip install logiover` `v1.1.0`)**, a **65-tool MIT MCP Server (`v1.9.0`)** for Claude & Cursor, 5 CASA-free **Google Sheets Add-ons**, and **329+** Pay-Per-Event bulk extractors & Multi-Tenant Standby APIs on **Apify Store**.
 
-- **REST API Catalog & OpenAPI 3.1 Docs:** https://logiover.com/apis/
+- **REST API Catalog & OpenAPI 3.1 Docs (78 APIs):** https://logiover.com/apis/
 - **Bulk Web Scrapers & Standby Server APIs (329+ Actors):** https://logiover.com/scrapers/
 - **AI Agent & MCP Discovery Hub:** https://logiover.com/ai-agents/
-- **419+ Step-by-Step Developer Guides:** https://logiover.com/guides/
-- **Official Python SDK (PyPI):** https://pypi.org/project/logiover/ (`pip install logiover`)
-- **MCP Server for Claude, Cursor & Windsurf (60 Tools):** https://github.com/logiover/logiover-mcp-server
-- **RapidAPI Provider Hub ($0/mo BASIC on All 73 APIs):** https://rapidapi.com/user/logiover
-- **API.market Storefront (Free Trial + PAYG):** https://api.market/store/logiover
+- **430+ Step-by-Step Developer Guides & Blueprints:** https://logiover.com/guides/
+- **Official Python SDK (PyPI `v1.1.0`):** https://pypi.org/project/logiover/ (`pip install logiover`)
+- **MCP Server for Claude, Cursor & Windsurf (65 Tools):** https://github.com/logiover/logiover-mcp-server
+- **RapidAPI Provider Hub ($0/mo BASIC on All 78 APIs):** https://rapidapi.com/user/logiover
+- **API.market Storefront (69+ Approved · Free Trial + PAYG):** https://api.market/store/logiover
 - **Machine-Readable LLM Catalog (`llms.txt`):** https://logiover.com/llms.txt
 
 ## Open-Source Client Starter Kits (TypeScript, Python & n8n)
 
+- [whois-rdap-domain-fraud-scorer-kit](https://github.com/logiover/whois-rdap-domain-fraud-scorer-kit) — Authoritative IANA/TLD RDAP domain age, phishing NRD scorer, expiry alerts & RIR IP netblock lookup
+- [dmarc-spf-dkim-email-security-auditor-kit](https://github.com/logiover/dmarc-spf-dkim-email-security-auditor-kit) — Automated 0–100 DMARC, SPF 10-lookup, DKIM RSA bit-length, BIMI & MTA-STS email auditor
+- [pubmed-biomedical-rag-agent-kit](https://github.com/logiover/pubmed-biomedical-rag-agent-kit) — Biomedical & clinical RAG starter combining 37M+ PubMed/MEDLINE papers, MeSH & citations
+- [us-census-hmda-fips-geocoder-kit](https://github.com/logiover/us-census-hmda-fips-geocoder-kit) — Official US Census TIGER/Line street geocoder returning 11-digit Tract & 15-digit Block FIPS GEOIDs
 - [osv-sbom-cve-security-scanner-kit](https://github.com/logiover/osv-sbom-cve-security-scanner-kit) — CI/CD SBOM dependency vulnerability audit combining OSV.dev, U.S. CISA KEV & FIRST.org EPSS
 - [eu-vat-vies-saas-checkout-validator](https://github.com/logiover/eu-vat-vies-saas-checkout-validator) — Live EU Commission VIES VAT verification, 34-country Tax ID syntax check & EU27 VAT calculator
 - [uk-property-crime-food-hygiene-kit](https://github.com/logiover/uk-property-crime-food-hygiene-kit) — UK postcode street-crime safety score (0–100), FSA Food Hygiene ratings & NESO grid carbon intensity
-- [apify-mcp-ai-agents-scrapers-kit](https://github.com/logiover/apify-mcp-ai-agents-scrapers-kit) — Connect Claude Desktop, Cursor, LangChain, CrewAI & Python to 329+ hosted web scrapers & 73+ REST APIs
+- [apify-mcp-ai-agents-scrapers-kit](https://github.com/logiover/apify-mcp-ai-agents-scrapers-kit) — Connect Claude Desktop, Cursor, LangChain, CrewAI & Python to 329+ hosted web scrapers & 78+ REST APIs
 - [ai-agent-data-tools-cookbook](https://github.com/logiover/ai-agent-data-tools-cookbook) — OpenAI Agents SDK, Anthropic Claude, Gemini, LangChain & CrewAI live data tool blueprints
 - [global-macro-cpi-rates-starter](https://github.com/logiover/global-macro-cpi-rates-starter) — IMF CPI inflation forecasts, ECB policy rates, US Treasury yields & 150-country inflation calculator
 - [cfpb-bank-risk-monitor-starter](https://github.com/logiover/cfpb-bank-risk-monitor-starter) — Monitor US CFPB bank, credit card & fintech consumer complaints and company risk profiles
@@ -29,7 +33,7 @@ We engineer sub-second, edge-cached JSON REST APIs across **RapidAPI** (73 publi
 - [amazon-price-monitor-starter](https://github.com/logiover/amazon-price-monitor-starter) — Real-time Amazon ASIN BuyBox prices, offers & reviews
 - [b2b-lead-enrichment-pipeline](https://github.com/logiover/b2b-lead-enrichment-pipeline) — Company domain email finder + disposable email MX/RDAP validator
 
-## Live REST APIs (73 Public APIs · 276+ Endpoints)
+## Live REST APIs (78 Public APIs · 304+ Endpoints)
 
 | API | Category | Endpoints | Links |
 |---|---|---:|---|
@@ -106,6 +110,11 @@ We engineer sub-second, edge-cached JSON REST APIs across **RapidAPI** (73 publi
 | **UK Street Crime, Safety Score & Police Neighborhoods API** | Location | 4 | [Docs & n8n JSON](https://logiover.com/apis/uk-street-crime-safety-score-police-neighborhoods-api/) · [RapidAPI](https://rapidapi.com/logiover/api/uk-street-crime-safety-score-police-neighborhoods-api) |
 | **UK Food Hygiene Ratings & Restaurant Inspection API** | Food | 4 | [Docs & n8n JSON](https://logiover.com/apis/uk-food-hygiene-ratings-restaurant-inspection-api/) · [RapidAPI](https://rapidapi.com/logiover/api/uk-food-hygiene-ratings-restaurant-inspection-api) |
 | **EU Economic Indicators, HICP Inflation & GDP Stats API** | Finance | 4 | [Docs & n8n JSON](https://logiover.com/apis/eu-economic-indicators-hicp-inflation-gdp-stats-api/) · [RapidAPI](https://rapidapi.com/logiover/api/eu-economic-indicators-hicp-inflation-gdp-stats-api) |
+| **Domain WHOIS, RDAP Expiry, Registrar & IP Netblock API** | Cybersecurity | 4 | [Docs & n8n JSON](https://logiover.com/apis/domain-whois-rdap-expiry-registrar-ip-netblock-api/) · [RapidAPI](https://rapidapi.com/logiover/api/domain-whois-rdap-expiry-registrar-ip-netblock-api) |
+| **DMARC, SPF, DKIM, BIMI & Email Security Audit API** | Cybersecurity | 4 | [Docs & n8n JSON](https://logiover.com/apis/dmarc-spf-dkim-bimi-email-security-audit-api/) · [RapidAPI](https://rapidapi.com/logiover/api/dmarc-spf-dkim-bimi-email-security-audit-api) |
+| **PubMed Biomedical Research, Abstracts & Citations API** | Science | 4 | [Docs & n8n JSON](https://logiover.com/apis/pubmed-biomedical-research-abstracts-citations-api/) · [RapidAPI](https://rapidapi.com/logiover/api/pubmed-biomedical-research-abstracts-citations-api) |
+| **Global Data Centers, IXP Peering & Carrier ASN API** | Monitoring | 4 | [Docs & n8n JSON](https://logiover.com/apis/global-data-centers-ixp-peering-carrier-asn-api/) · [RapidAPI](https://rapidapi.com/logiover/api/global-data-centers-ixp-peering-carrier-asn-api) |
+| **US Census Street Geocoder, FIPS Tracts & Counties API** | Location | 4 | [Docs & n8n JSON](https://logiover.com/apis/us-census-street-geocoder-fips-tracts-counties-api/) · [RapidAPI](https://rapidapi.com/logiover/api/us-census-street-geocoder-fips-tracts-counties-api) |
 
 ---
 
