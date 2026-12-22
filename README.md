@@ -1,39 +1,31 @@
-# Logiover — 78+ Edge REST APIs (304+ Endpoints), 329+ Cloud Web Scrapers, Python SDK & 65-Tool MCP Server
+# Logiover — 78 Real-Time Edge REST APIs, 329 Cloud Web Scrapers, Python SDK & 65-Tool MCP Server
 
-We engineer sub-second, edge-cached JSON REST APIs across **RapidAPI** (78 public APIs), **API.market** (80 APIs / 69+ Approved Live with Free Trial & PAYG), and **Zyla API Hub** (75+ live listings), an official **Python SDK on PyPI (`pip install logiover` `v1.1.0`)**, a **65-tool MIT MCP Server (`v1.9.0`)** for Claude & Cursor, 5 CASA-free **Google Sheets Add-ons**, and **329+** Pay-Per-Event bulk extractors & Multi-Tenant Standby APIs on **Apify Store**.
+We build sub-second, edge-cached JSON REST APIs across **RapidAPI** (78 public APIs · 304 live endpoints), **API.market** (69 approved & 80 total APIs with Free Trial & PAYG), and **Zyla API Hub** (80 live listings), alongside **329** pay-per-event bulk data scrapers & multi-tenant Standby HTTP APIs on **Apify Store** (398,000+ runs), an official zero-dependency **Python SDK on PyPI** (`pip install logiover`), a **65-tool MIT MCP Server** for Claude & Cursor, and **5 Google Sheets Add-ons**.
 
-- **REST API Catalog & OpenAPI 3.1 Docs (78 APIs):** https://logiover.com/apis/
-- **Bulk Web Scrapers & Standby Server APIs (329+ Actors):** https://logiover.com/scrapers/
-- **AI Agent & MCP Discovery Hub:** https://logiover.com/ai-agents/
-- **430+ Step-by-Step Developer Guides & Blueprints:** https://logiover.com/guides/
-- **Official Python SDK (PyPI `v1.1.0`):** https://pypi.org/project/logiover/ (`pip install logiover`)
-- **MCP Server for Claude, Cursor & Windsurf (65 Tools):** https://github.com/logiover/logiover-mcp-server
-- **RapidAPI Provider Hub ($0/mo BASIC on All 78 APIs):** https://rapidapi.com/user/logiover
-- **API.market Storefront (69+ Approved · Free Trial + PAYG):** https://api.market/store/logiover
-- **Machine-Readable LLM Catalog (`llms.txt`):** https://logiover.com/llms.txt
+- **REST API Catalog & OpenAPI 3.0 Docs:** https://logiover.com/apis/
+- **Official Python SDK (PyPI v1.1.0):** https://pypi.org/project/logiover/ (`pip install logiover`)
+- **MCP Server for Claude, Cursor & Windsurf (v1.9.0 · 65 Live Tools):** https://github.com/logiover/logiover-mcp-server
+- **AI Agent Discovery Hub (`llms.txt`, A2A & OpenAPI 3.1):** https://logiover.com/ai-agents/
+- **RapidAPI Provider Hub ($0/mo Free BASIC Tier on All 78 APIs):** https://rapidapi.com/user/logiover
+- **API.market Storefront (69+ Live · Free Trial + PAYG):** https://api.market/store/logiover
+- **Bulk Scrapers Catalog (329 Apify Actors):** https://logiover.com/scrapers/
+- **Developer Guides (451 Engineering Tutorials):** https://logiover.com/guides/
+- **Google Sheets Add-ons (5 Vertical Tools):** https://logiover.com/sheets/
 
-## Open-Source Client Starter Kits (TypeScript, Python & n8n)
+## Featured Open-Source Client Starter Kits (Python, TypeScript & n8n)
 
-- [whois-rdap-domain-fraud-scorer-kit](https://github.com/logiover/whois-rdap-domain-fraud-scorer-kit) — Authoritative IANA/TLD RDAP domain age, phishing NRD scorer, expiry alerts & RIR IP netblock lookup
-- [dmarc-spf-dkim-email-security-auditor-kit](https://github.com/logiover/dmarc-spf-dkim-email-security-auditor-kit) — Automated 0–100 DMARC, SPF 10-lookup, DKIM RSA bit-length, BIMI & MTA-STS email auditor
-- [pubmed-biomedical-rag-agent-kit](https://github.com/logiover/pubmed-biomedical-rag-agent-kit) — Biomedical & clinical RAG starter combining 37M+ PubMed/MEDLINE papers, MeSH & citations
-- [us-census-hmda-fips-geocoder-kit](https://github.com/logiover/us-census-hmda-fips-geocoder-kit) — Official US Census TIGER/Line street geocoder returning 11-digit Tract & 15-digit Block FIPS GEOIDs
-- [osv-sbom-cve-security-scanner-kit](https://github.com/logiover/osv-sbom-cve-security-scanner-kit) — CI/CD SBOM dependency vulnerability audit combining OSV.dev, U.S. CISA KEV & FIRST.org EPSS
-- [eu-vat-vies-saas-checkout-validator](https://github.com/logiover/eu-vat-vies-saas-checkout-validator) — Live EU Commission VIES VAT verification, 34-country Tax ID syntax check & EU27 VAT calculator
-- [uk-property-crime-food-hygiene-kit](https://github.com/logiover/uk-property-crime-food-hygiene-kit) — UK postcode street-crime safety score (0–100), FSA Food Hygiene ratings & NESO grid carbon intensity
-- [apify-mcp-ai-agents-scrapers-kit](https://github.com/logiover/apify-mcp-ai-agents-scrapers-kit) — Connect Claude Desktop, Cursor, LangChain, CrewAI & Python to 329+ hosted web scrapers & 78+ REST APIs
-- [ai-agent-data-tools-cookbook](https://github.com/logiover/ai-agent-data-tools-cookbook) — OpenAI Agents SDK, Anthropic Claude, Gemini, LangChain & CrewAI live data tool blueprints
-- [global-macro-cpi-rates-starter](https://github.com/logiover/global-macro-cpi-rates-starter) — IMF CPI inflation forecasts, ECB policy rates, US Treasury yields & 150-country inflation calculator
-- [cfpb-bank-risk-monitor-starter](https://github.com/logiover/cfpb-bank-risk-monitor-starter) — Monitor US CFPB bank, credit card & fintech consumer complaints and company risk profiles
-- [cisa-kev-epss-cve-triage-kit](https://github.com/logiover/cisa-kev-epss-cve-triage-kit) — Automated SOC vulnerability triage combining MITRE CVE 5.1, FIRST.org EPSS & U.S. CISA KEV
-- [edu-domain-university-verifier-kit](https://github.com/logiover/edu-domain-university-verifier-kit) — Verify global student .edu & academic email domains across 115,000+ ROR universities
-- [youtube-transcript-mcp-starter](https://github.com/logiover/youtube-transcript-mcp-starter) — YouTube transcripts & chapters for RAG & AI agents (no v3 quota)
-- [url-to-llm-markdown-rag-kit](https://github.com/logiover/url-to-llm-markdown-rag-kit) — Convert any URL into clean, token-optimized Markdown for LangChain & Claude
-- [shopify-store-spy-n8n-kit](https://github.com/logiover/shopify-store-spy-n8n-kit) — Track competitor Shopify best sellers, variant pricing & stock
-- [amazon-price-monitor-starter](https://github.com/logiover/amazon-price-monitor-starter) — Real-time Amazon ASIN BuyBox prices, offers & reviews
-- [b2b-lead-enrichment-pipeline](https://github.com/logiover/b2b-lead-enrichment-pipeline) — Company domain email finder + disposable email MX/RDAP validator
+- [logiover-python-sdk](https://github.com/logiover/logiover-python-sdk) — Official zero-dependency Python client (`pip install logiover`) for all 78 REST APIs & 329 Apify Scrapers
+- [logiover-mcp-server](https://github.com/logiover/logiover-mcp-server) — 65-tool Model Context Protocol (MCP) server for Claude Desktop, Cursor, Windsurf & OpenAI Agents
+- [web-search-serp-news-ai-agent-kit](https://github.com/logiover/web-search-serp-news-ai-agent-kit) — Sub-second Web Search SERP, Breaking News RSS & Autocomplete grounding for RAG agents
+- [peeringdb-ixp-datacenter-asn-intel-kit](https://github.com/logiover/peeringdb-ixp-datacenter-asn-intel-kit) — Colocation data centers, IXPs (DE-CIX/AMS-IX/LINX) & carrier ASN peering intelligence
+- [european-b2b-impressum-vies-vat-kyb-kit](https://github.com/logiover/european-b2b-impressum-vies-vat-kyb-kit) — DACH/EU Website Impressum contact extraction + live European Commission VIES VAT verification
+- [whois-rdap-domain-fraud-scorer-kit](https://github.com/logiover/whois-rdap-domain-fraud-scorer-kit) — Authoritative IANA/TLD RDAP domain age, expiry alerts & RIR IP netblock fraud scoring
+- [dmarc-spf-dkim-email-security-auditor-kit](https://github.com/logiover/dmarc-spf-dkim-email-security-auditor-kit) — Automated DMARC, SPF 10-lookup, DKIM RSA bit strength, BIMI & MTA-STS domain auditing
+- [pubmed-biomedical-rag-agent-kit](https://github.com/logiover/pubmed-biomedical-rag-agent-kit) — 37M+ PubMed/MEDLINE biomedical abstracts, MeSH terms & citation graphs for clinical RAG
+- [us-census-hmda-fips-geocoder-kit](https://github.com/logiover/us-census-hmda-fips-geocoder-kit) — U.S. Census TIGER/Line street geocoding + 11-digit Tract & 15-digit Block FIPS GEOIDs
+- [osv-sbom-cve-security-scanner-kit](https://github.com/logiover/osv-sbom-cve-security-scanner-kit) — Real-time OSV.dev SBOM dependency vulnerability & CISA KEV/EPSS exploit triage
 
-## Live REST APIs (78 Public APIs · 304+ Endpoints)
+## Live REST APIs (78 Public APIs · 304 Endpoints)
 
 | API | Category | Endpoints | Links |
 |---|---|---:|---|
