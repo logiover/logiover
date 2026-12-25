@@ -1,17 +1,17 @@
-# Logiover — 83 Real-Time Edge REST APIs, 329 Cloud Web Scrapers, Python SDK & 70-Tool MCP Server
+# Logiover — 88 Real-Time Edge REST APIs, 329 Cloud Web Scrapers, Python SDK & 75-Tool MCP Server
 
-We build sub-second, edge-cached JSON REST APIs across **RapidAPI** (83 public APIs · 324 live endpoints), **API.market** (71 approved & 85 total APIs with Free Trial & PAYG), and **Zyla API Hub** (85 live listings), alongside **329** pay-per-event bulk data scrapers & multi-tenant Standby HTTP APIs on **Apify Store** (400,000+ runs), an official zero-dependency **Python SDK on PyPI** (`pip install logiover` `v1.2.0`), a **70-tool MIT MCP Server** (`v1.10.0`) for Claude & Cursor, and **5 Google Sheets Add-ons**.
+We build sub-second, edge-cached JSON REST APIs across **RapidAPI** (88 public APIs · 344 live endpoints), **API.market** (77 approved & 90 total APIs with Free Trial & PAYG), and **Zyla API Hub** (90 live listings), alongside **329** pay-per-event bulk data scrapers & multi-tenant Standby HTTP APIs on **Apify Store** (400,700+ runs), an official zero-dependency **Python SDK on PyPI** (`pip install logiover` `v1.3.0`), a **75-tool MIT MCP Server** (`v1.11.0`) for Claude & Cursor, and **5 Google Sheets Add-ons**.
 
 - **REST API Catalog & OpenAPI 3.0 Docs:** https://logiover.com/apis/
-- **Official Python SDK (PyPI v1.2.0):** https://pypi.org/project/logiover/ (`pip install logiover`)
-- **MCP Server for Claude, Cursor & Windsurf (v1.10.0 · 70 Live Tools):** https://github.com/logiover/logiover-mcp-server
+- **Official Python SDK (PyPI v1.3.0):** https://pypi.org/project/logiover/ (`pip install logiover`)
+- **MCP Server for Claude, Cursor & Windsurf (v1.11.0 · 75 Live Tools):** https://github.com/logiover/logiover-mcp-server
 - **AI Agent Discovery Hub (`llms.txt`, A2A & OpenAPI 3.1):** https://logiover.com/ai-agents/
-- **RapidAPI Provider Hub ($0/mo Free BASIC Tier on All 83 APIs):** https://rapidapi.com/user/logiover
-- **API.market Storefront (71+ Live · Free Trial + PAYG):** https://api.market/store/logiover
+- **RapidAPI Provider Hub ($0/mo Free BASIC Tier on All 88 APIs):** https://rapidapi.com/user/logiover
+- **API.market Storefront (77+ Live · Free Trial + PAYG):** https://api.market/store/logiover
 - **Bulk Scrapers Catalog (329 Apify Actors):** https://logiover.com/scrapers/
-- **Developer Guides (456 Engineering Tutorials):** https://logiover.com/guides/
+- **Developer Guides (461 Engineering Tutorials):** https://logiover.com/guides/
 
-## Live REST APIs (83 Public APIs · 324 Endpoints)
+## Live REST APIs (88 Public APIs · 344 Endpoints)
 
 | API | Category | Endpoints | Links |
 |---|---|---:|---|
@@ -98,6 +98,11 @@ We build sub-second, edge-cached JSON REST APIs across **RapidAPI** (83 public A
 | **France Company Registry, SIREN/SIRET & Directors KYB API** | Business | 4 | [Docs & n8n JSON](https://logiover.com/apis/france-company-registry-siren-siret-directors-kyb-api/) · [RapidAPI](https://rapidapi.com/logiover/api/france-company-registry-siren-siret-directors-kyb-api) |
 | **Norway Company Registry, Org Number, CEO & Board KYB API** | Business | 4 | [Docs & n8n JSON](https://logiover.com/apis/norway-company-registry-org-number-ceo-board-kyb-api/) · [RapidAPI](https://rapidapi.com/logiover/api/norway-company-registry-org-number-ceo-board-kyb-api) |
 | **UK Land Registry House Price Index & Valuations API** | Business | 4 | [Docs & n8n JSON](https://logiover.com/apis/uk-land-registry-house-price-index-valuations-api/) · [RapidAPI](https://rapidapi.com/logiover/api/uk-land-registry-house-price-index-valuations-api) |
+| **Bank of Canada CORRA, Policy Rate, CAD FX & CPI API** | Finance | 4 | [Docs & n8n JSON](https://logiover.com/apis/bank-of-canada-corra-policy-rate-cad-fx-cpi-api/) · [RapidAPI](https://rapidapi.com/logiover/api/bank-of-canada-corra-policy-rate-cad-fx-cpi-api) |
+| **ECB Euro Short-Term Rate ESTR, Yield Curve & Euribor API** | Finance | 4 | [Docs & n8n JSON](https://logiover.com/apis/ecb-euro-short-term-rate-estr-yield-curve-euribor-api/) · [RapidAPI](https://rapidapi.com/logiover/api/ecb-euro-short-term-rate-estr-yield-curve-euribor-api) |
+| **Solar PV Output, Rooftop Irradiance & Elevation API** | Weather | 4 | [Docs & n8n JSON](https://logiover.com/apis/solar-pv-output-rooftop-irradiance-elevation-api/) · [RapidAPI](https://rapidapi.com/logiover/api/solar-pv-output-rooftop-irradiance-elevation-api) |
+| **Finland Company Registry, Y-tunnus, EU VAT & Tax KYB API** | Business | 4 | [Docs & n8n JSON](https://logiover.com/apis/finland-company-registry-y-tunnus-eu-vat-tax-kyb-api/) · [RapidAPI](https://rapidapi.com/logiover/api/finland-company-registry-y-tunnus-eu-vat-tax-kyb-api) |
+| **Czech Company Registry ARES, ICO, VAT & Board KYB API** | Business | 4 | [Docs & n8n JSON](https://logiover.com/apis/czech-company-registry-ares-ico-vat-board-kyb-api/) · [RapidAPI](https://rapidapi.com/logiover/api/czech-company-registry-ares-ico-vat-board-kyb-api) |
 
 ---
 
