@@ -21,6 +21,12 @@ We build production, commercial-safe JSON REST APIs across **RapidAPI** (88 publ
 - [solar-pv-irradiance-pvwatts-python-kit](https://github.com/logiover/solar-pv-irradiance-pvwatts-python-kit) — Rooftop Solar PV kWh modeling, 7-day GTI forecasting & NASA SRTM 90m DEM elevation
 - [ai-agent-data-tools-cookbook](https://github.com/logiover/ai-agent-data-tools-cookbook) — OpenAI Agents SDK, Claude, Gemini, LangChain, CrewAI & n8n recipes
 
+
+### Industry Architecture Blueprints & 88 n8n Workflows
+- **[6 Industry Solution Blueprints](https://logiover.com/use-cases/)** — End-to-end stacks for AI/RAG Agents, European KYB & VAT, Central Bank Rates (SOFR/CORRA/€STR), E-Commerce Price Monitoring, B2B Lead Enrichment, and PropTech/Solar PV.
+- **[88 Ready-to-Import n8n AI & Data Workflows](https://github.com/logiover/n8n-ai-agent-data-workflows)** — Copy-paste JSON workflows for n8n + MCP Server (`MIT`).
+- **[Glama Verified MCP Server Listing](https://glama.ai/mcp/servers/logiover/logiover-mcp-server)** — 75 zero-dependency edge tools for Claude Desktop, Cursor & Windsurf.
+
 ## Live REST APIs on RapidAPI (88 Public APIs)
 
 | API | Category | Endpoints | Links |
