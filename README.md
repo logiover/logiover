@@ -1,17 +1,27 @@
-# Logiover — 88 Real-Time Edge REST APIs, 329 Cloud Web Scrapers, Python SDK & 75-Tool MCP Server
+# Logiover — Edge-Cached Real-Time REST APIs, 75-Tool MCP Server, Free Dev Tools & 329 Cloud Scrapers
 
-We build sub-second, edge-cached JSON REST APIs across **RapidAPI** (88 public APIs · 344 live endpoints), **API.market** (77 approved & 90 total APIs with Free Trial & PAYG), and **Zyla API Hub** (90 live listings), alongside **329** pay-per-event bulk data scrapers & multi-tenant Standby HTTP APIs on **Apify Store** (400,700+ runs), an official zero-dependency **Python SDK on PyPI** (`pip install logiover` `v1.3.0`), a **75-tool MIT MCP Server** (`v1.11.0`) for Claude & Cursor, and **5 Google Sheets Add-ons**.
+We build production, commercial-safe JSON REST APIs across **RapidAPI** (88 public APIs · 336 endpoints), **API.market** (79+ approved APIs with Free Trial & PAYG), and **Zyla API Hub** (90 live listings), plus **329** Pay-Per-Event bulk web scrapers on **Apify Store**, a **75-tool MIT MCP Server**, an official zero-dependency **Python SDK on PyPI** (`pip install logiover`), **8 free client-side browser developer tools**, and **5 Google Sheets add-ons**.
 
-- **REST API Catalog & OpenAPI 3.0 Docs:** https://logiover.com/apis/
-- **Official Python SDK (PyPI v1.3.0):** https://pypi.org/project/logiover/ (`pip install logiover`)
-- **MCP Server for Claude, Cursor & Windsurf (v1.11.0 · 75 Live Tools):** https://github.com/logiover/logiover-mcp-server
-- **AI Agent Discovery Hub (`llms.txt`, A2A & OpenAPI 3.1):** https://logiover.com/ai-agents/
-- **RapidAPI Provider Hub ($0/mo Free BASIC Tier on All 88 APIs):** https://rapidapi.com/user/logiover
-- **API.market Storefront (77+ Live · Free Trial + PAYG):** https://api.market/store/logiover
-- **Bulk Scrapers Catalog (329 Apify Actors):** https://logiover.com/scrapers/
-- **Developer Guides (461 Engineering Tutorials):** https://logiover.com/guides/
+- **REST API Catalog & OpenAPI 3.1 Docs:** https://logiover.com/apis/
+- **8 Free Browser Developer Tools (Zero Signup):** https://logiover.com/tools/
+- **API & Scraper Comparisons Hub (2026):** https://logiover.com/alternatives/
+- **AI Agents & 75-Tool MCP Hub:** https://logiover.com/ai-agents/
+- **Official Python SDK (PyPI):** https://pypi.org/project/logiover/ (`pip install logiover`)
+- **RapidAPI Hub (Free BASIC Tier on All 88 APIs):** https://rapidapi.com/user/logiover
+- **API.market Storefront (79+ Approved · PAYG):** https://api.market/store/logiover
+- **Apify Store Profile (329 Scrapers · 401k+ Runs):** https://apify.com/logiover
+- **AI / LLM Discovery (`llms.txt`):** https://logiover.com/llms.txt
 
-## Live REST APIs (88 Public APIs · 344 Endpoints)
+## Featured Open-Source Repositories & Reference Kits
+
+- [logiover-mcp-server](https://github.com/logiover/logiover-mcp-server) — **75-tool MIT MCP Server** for Claude Desktop, Claude Code, Cursor & Windsurf
+- [logiover-python-sdk](https://github.com/logiover/logiover-python-sdk) — Official zero-dependency Python client (`pip install logiover`) for RapidAPI + Apify
+- [awesome-commercial-open-data-apis](https://github.com/logiover/awesome-commercial-open-data-apis) — Curated commercial-safe Government, Central Bank, KYB, Healthcare & Cybersecurity APIs
+- [ai-search-geo-robots-llms-toolkit](https://github.com/logiover/ai-search-geo-robots-llms-toolkit) — Production templates for `robots.txt`, `llms.txt`, A2A `agent-card.json` & MCP `server-card.json`
+- [solar-pv-irradiance-pvwatts-python-kit](https://github.com/logiover/solar-pv-irradiance-pvwatts-python-kit) — Rooftop Solar PV kWh modeling, 7-day GTI forecasting & NASA SRTM 90m DEM elevation
+- [ai-agent-data-tools-cookbook](https://github.com/logiover/ai-agent-data-tools-cookbook) — OpenAI Agents SDK, Claude, Gemini, LangChain, CrewAI & n8n recipes
+
+## Live REST APIs on RapidAPI (88 Public APIs)
 
 | API | Category | Endpoints | Links |
 |---|---|---:|---|
@@ -105,5 +115,4 @@ We build sub-second, edge-cached JSON REST APIs across **RapidAPI** (88 public A
 | **Czech Company Registry ARES, ICO, VAT & Board KYB API** | Business | 4 | [Docs & n8n JSON](https://logiover.com/apis/czech-company-registry-ares-ico-vat-board-kyb-api/) · [RapidAPI](https://rapidapi.com/logiover/api/czech-company-registry-ares-ico-vat-board-kyb-api) |
 
 ---
-
-Contact: support@logiover.com · Website: https://logiover.com
+Website: https://logiover.com · Contact: support@logiover.com
